@@ -1,0 +1,10 @@
+{
+  "name": "vue-content-mapper-script-src-components",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@vue/content-mapper": "4.0.0-alpha.3",
+    "typescript": "7.1.0-beta",
+    "vue": "3.5.46"
+  }
+}
