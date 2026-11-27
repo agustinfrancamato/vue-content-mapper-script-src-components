@@ -1,6 +1,6 @@
 # content-mapper: `components` of a `<script src>` file is typed as `{}`
 
-Minimal reproduction for https://github.com/vuejs/language-tools/issues/6385.
+Minimal reproduction for https://github.com/vuejs/language-tools/issues/6386.
 
 ```sh
 npm install
